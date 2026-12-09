@@ -6,7 +6,7 @@
 <title>サービス | 一本木ワークス</title>
 <meta name="description" content="名前を意味のある漢字に写すブランド「余韻 (Yoin)」のご紹介。">
 <link rel="stylesheet" href="style.css">
-<noscript><style>.rv{opacity:1;transform:none}.enso{--a:360deg}</style></noscript>
+<noscript><style>.rv{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
 <header class="site-header solid">
@@ -19,7 +19,6 @@
 </header>
 
 <div class="page-title">
-  <div class="enso-bg"></div>
   <div class="label">SERVICES</div>
   <h1>サービス</h1>
 </div>
@@ -86,7 +85,7 @@
 </footer>
 <script>
 (function(){
-  var els=document.querySelectorAll('.rv,.enso');
+  var els=document.querySelectorAll('.rv');
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
   var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.2});
   els.forEach(function(e){io.observe(e)});

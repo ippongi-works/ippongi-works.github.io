@@ -6,7 +6,7 @@
 <title>一本木ワークス | Ippongi Works</title>
 <meta name="description" content="一本木ワークスは、名前に宿る意味をかたちにするブランド「余韻 (Yoin)」を運営しています。">
 <link rel="stylesheet" href="style.css">
-<noscript><style>.rv{opacity:1;transform:none}.enso{--a:360deg}</style></noscript>
+<noscript><style>.rv{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
 <header class="site-header on-dark">
@@ -33,13 +33,12 @@
 </section>
 
 <section class="section paper">
-  <div class="wrap split">
+  <div class="wrap narrow">
     <div class="rv">
       <div class="label">PHILOSOPHY</div>
       <h2><span class="p">響きが消えたあとに、</span><span class="p">残るものをつくる。</span></h2>
       <p class="body-text"><span class="p">余韻とは、</span><span class="p">音がやんだあとにも</span><span class="p">心に残る響きのことです。</span><span class="p">名前もまた、</span><span class="p">呼ばれたあとに</span><span class="p">意味が残ります。</span><span class="p">わたしたちは、</span><span class="p">その意味を丁寧に選び、</span><span class="p">手に取れるかたちにして</span><span class="p">届けます。</span></p>
     </div>
-    <div class="enso" role="img" aria-label="墨で描いた円相"></div>
   </div>
 </section>
 
@@ -51,7 +50,7 @@
       <p class="body-text"><span class="p">英語など</span><span class="p">日本語以外の名前を、</span><span class="p">意味のある漢字に写し、</span><span class="p">Tシャツ、</span><span class="p">ステッカー、</span><span class="p">額装アート、</span><span class="p">デジタルデータとして</span><span class="p">お届けします。</span><span class="p">すべての注文に、</span><span class="p">一文字ずつの意味を記した</span><span class="p">Meaning Certificate が</span><span class="p">付きます。</span></p>
       <a class="btn" href="services.html">サービスを見る</a>
     </div>
-    <div class="photo tall rv d1"><img src="assets/room.jpg" alt="暗い色調の書斎。革の椅子とランプ" loading="lazy"></div>
+    <div class="duo rv d1"><figure><img src="assets/mock-classic.jpg" alt="Classic ラインのTシャツを着た2人" loading="lazy"><figcaption>Classic</figcaption></figure><figure><img src="assets/mock-dark.jpg" alt="Dark ラインのTシャツを着た2人" loading="lazy"><figcaption>Dark</figcaption></figure></div>
   </div>
 </section>
 <footer class="site-footer">
@@ -60,7 +59,7 @@
 </footer>
 <script>
 (function(){
-  var els=document.querySelectorAll('.rv,.enso');
+  var els=document.querySelectorAll('.rv');
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
   var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.2});
   els.forEach(function(e){io.observe(e)});
