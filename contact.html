@@ -6,9 +6,9 @@
 <title>Contact | 一本木ワークス</title>
 <meta name="description" content="一本木ワークスへのお問い合わせ。">
 <link rel="stylesheet" href="style.css">
+<noscript><style>.rv{opacity:1;transform:none}.enso{--a:360deg}</style></noscript>
 </head>
 <body>
-
 <header class="site-header solid">
   <a class="brand" href="index.html">一本木ワークス<small>IPPONGI WORKS</small></a>
   <nav class="nav">
@@ -19,24 +19,30 @@
 </header>
 
 <div class="page-title">
+  <div class="enso-bg"></div>
   <div class="label">CONTACT</div>
   <h1>お問い合わせ</h1>
 </div>
-
 <hr class="hairline">
 
 <section class="section paper">
   <div class="wrap">
-    <p class="body-text" style="margin-top:0">ご質問、ご相談、お取引のご連絡は、メールでお受けしています。</p>
-    <p style="margin-top:56px"><a class="mail" href="mailto:yoin@ippongi-works.com">yoin@ippongi-works.com</a></p>
-    <p class="body-text" style="margin-top:56px;font-size:14px;color:var(--mute)">余韻のご注文に関するご連絡は、Etsy のメッセージからもお送りいただけます。</p>
+    <p class="body-text rv" style="margin-top:0"><span class="p">ご質問、</span><span class="p">ご相談、</span><span class="p">お取引のご連絡は、</span><span class="p">メールでお受けしています。</span></p>
+    <p class="rv d1" style="margin-top:56px"><a class="mail" href="mailto:yoin@ippongi-works.com">yoin@ippongi-works.com</a></p>
+    <p class="body-text rv d2" style="margin-top:56px;font-size:14px;color:var(--mute)"><span class="p">余韻のご注文に関するご連絡は、</span><span class="p">Etsy のメッセージからも</span><span class="p">お送りいただけます。</span></p>
   </div>
 </section>
-
 <footer class="site-footer">
   <div>© Ippongi Works</div>
   <div><a href="contact.html">yoin@ippongi-works.com</a></div>
 </footer>
-
+<script>
+(function(){
+  var els=document.querySelectorAll('.rv,.enso');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.2});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
 </body>
 </html>

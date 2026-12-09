@@ -6,9 +6,9 @@
 <title>一本木ワークス | Ippongi Works</title>
 <meta name="description" content="一本木ワークスは、名前に宿る意味をかたちにするブランド「余韻 (Yoin)」を運営しています。">
 <link rel="stylesheet" href="style.css">
+<noscript><style>.rv{opacity:1;transform:none}.enso{--a:360deg}</style></noscript>
 </head>
 <body>
-
 <header class="site-header on-dark">
   <a class="brand" href="index.html">一本木ワークス<small>IPPONGI WORKS</small></a>
   <nav class="nav">
@@ -19,36 +19,52 @@
 </header>
 
 <section class="hero">
-  <div class="eyebrow">IPPONGI WORKS</div>
-  <h1>名前に宿る意味を、<br>かたちにする。</h1>
-  <div class="rule"></div>
-  <p class="lead">一本木ワークスは、ことばの響きと意味を大切にしたブランドを企画し、運営しています。いま手がけているのは、世界中の名前を日本語の漢字に写す「余韻 (Yoin)」です。</p>
-  <img class="seal" src="assets/seal.png" alt="余韻の落款">
+  <div>
+    <div class="eyebrow">IPPONGI WORKS</div>
+    <h1><span class="p">名前に宿る意味を、</span><span class="p">かたちにする。</span></h1>
+    <div class="rule"></div>
+    <p class="lead"><span class="p">一本木ワークスは、</span><span class="p">ことばの響きと意味を</span><span class="p">大切にしたブランドを</span><span class="p">企画し、運営しています。</span><span class="p">いま手がけているのは、</span><span class="p">世界中の名前を</span><span class="p">日本語の漢字に写す</span><span class="p">「余韻 (Yoin)」です。</span></p>
+  </div>
+  <div class="art">
+    <img class="brush" src="assets/brush-cream.png" alt="書家が筆で書いた「恵美里」">
+    <img class="seal" src="assets/seal.png" alt="余韻の落款">
+  </div>
+  <div class="scroll">SCROLL</div>
 </section>
 
 <section class="section paper">
-  <div class="wrap">
-    <div class="label">PHILOSOPHY</div>
-    <h2>響きが消えたあとに、<br>残るものをつくる。</h2>
-    <p class="body-text">余韻とは、音がやんだあとにも心に残る響きのことです。名前もまた、呼ばれたあとに意味が残ります。わたしたちは、その意味を丁寧に選び、手に取れるかたちにして届けます。</p>
+  <div class="wrap split">
+    <div class="rv">
+      <div class="label">PHILOSOPHY</div>
+      <h2><span class="p">響きが消えたあとに、</span><span class="p">残るものをつくる。</span></h2>
+      <p class="body-text"><span class="p">余韻とは、</span><span class="p">音がやんだあとにも</span><span class="p">心に残る響きのことです。</span><span class="p">名前もまた、</span><span class="p">呼ばれたあとに</span><span class="p">意味が残ります。</span><span class="p">わたしたちは、</span><span class="p">その意味を丁寧に選び、</span><span class="p">手に取れるかたちにして</span><span class="p">届けます。</span></p>
+    </div>
+    <div class="enso" role="img" aria-label="墨で描いた円相"></div>
   </div>
 </section>
 
-<hr class="hairline">
-
-<section class="section">
-  <div class="wrap">
-    <div class="label">SERVICES</div>
-    <h2>余韻 (Yoin)</h2>
-    <p class="body-text">英語など日本語以外の名前を、意味のある漢字に写し、Tシャツ、ステッカー、額装アート、デジタルデータとしてお届けします。すべての注文に、一文字ずつの意味を記した Meaning Certificate が付きます。</p>
-    <a class="btn" href="services.html">サービスを見る</a>
+<section class="section dark">
+  <div class="wrap split">
+    <div class="rv">
+      <div class="label">SERVICES</div>
+      <h2>余韻 (Yoin)</h2>
+      <p class="body-text"><span class="p">英語など</span><span class="p">日本語以外の名前を、</span><span class="p">意味のある漢字に写し、</span><span class="p">Tシャツ、</span><span class="p">ステッカー、</span><span class="p">額装アート、</span><span class="p">デジタルデータとして</span><span class="p">お届けします。</span><span class="p">すべての注文に、</span><span class="p">一文字ずつの意味を記した</span><span class="p">Meaning Certificate が</span><span class="p">付きます。</span></p>
+      <a class="btn" href="services.html">サービスを見る</a>
+    </div>
+    <div class="photo tall rv d1"><img src="assets/room.jpg" alt="暗い色調の書斎。革の椅子とランプ" loading="lazy"></div>
   </div>
 </section>
-
 <footer class="site-footer">
   <div>© Ippongi Works</div>
   <div><a href="contact.html">yoin@ippongi-works.com</a></div>
 </footer>
-
+<script>
+(function(){
+  var els=document.querySelectorAll('.rv,.enso');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.2});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
 </body>
 </html>

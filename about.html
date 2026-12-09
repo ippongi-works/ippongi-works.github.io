@@ -6,9 +6,9 @@
 <title>About | 一本木ワークス</title>
 <meta name="description" content="屋号「一本木」の由来と、一本木ワークスについて。">
 <link rel="stylesheet" href="style.css">
+<noscript><style>.rv{opacity:1;transform:none}.enso{--a:360deg}</style></noscript>
 </head>
 <body>
-
 <header class="site-header solid">
   <a class="brand" href="index.html">一本木ワークス<small>IPPONGI WORKS</small></a>
   <nav class="nav">
@@ -19,36 +19,45 @@
 </header>
 
 <div class="page-title">
+  <div class="enso-bg"></div>
   <div class="label">ABOUT</div>
   <h1>一本木ワークスについて</h1>
 </div>
-
 <hr class="hairline">
 
 <section class="section paper">
-  <div class="wrap">
-    <div class="label">NAME</div>
-    <h2>受け継いだ屋号を、<br>あたらしい仕事へ。</h2>
-    <p class="body-text">「一本木」は、父方から受け継がれてきた家の名です。受け継いだものを、あたらしい仕事のなかに生かしたいという思いで、屋号にしました。</p>
+  <div class="wrap split">
+    <div class="rv">
+      <div class="label">NAME</div>
+      <h2><span class="p">受け継いだ屋号を、</span><span class="p">あたらしい仕事へ。</span></h2>
+      <p class="body-text"><span class="p">「一本木」は、</span><span class="p">父方から受け継がれてきた</span><span class="p">家の名です。</span><span class="p">受け継いだものを、</span><span class="p">あたらしい仕事のなかに</span><span class="p">生かしたいという思いで、</span><span class="p">屋号にしました。</span></p>
+    </div>
+    <div class="photo tall rv d1"><img src="assets/room.jpg" alt="" loading="lazy"></div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <div class="label">OVERVIEW</div>
+    <div class="label rv">OVERVIEW</div>
     <dl class="facts">
-      <div class="fact"><dt>屋号</dt><dd>一本木ワークス (Ippongi Works)</dd></div>
-      <div class="fact"><dt>運営ブランド</dt><dd>余韻 (Yoin)</dd></div>
-      <div class="fact"><dt>運営者</dt><dd>Taku Ippongi</dd></div>
-      <div class="fact"><dt>事業内容</dt><dd>名前を漢字に写したアパレル・雑貨・アート・デジタルデータの企画、販売</dd></div>
+      <div class="fact rv"><dt>屋号</dt><dd>一本木ワークス (Ippongi Works)</dd></div>
+      <div class="fact rv"><dt>運営ブランド</dt><dd>余韻 (Yoin)</dd></div>
+      <div class="fact rv"><dt>運営者</dt><dd>Taku Ippongi</dd></div>
+      <div class="fact rv"><dt>事業内容</dt><dd><span class="p">名前を漢字に写した</span><span class="p">アパレル・雑貨・アート・</span><span class="p">デジタルデータの</span><span class="p">企画、販売</span></dd></div>
     </dl>
   </div>
 </section>
-
 <footer class="site-footer">
   <div>© Ippongi Works</div>
   <div><a href="contact.html">yoin@ippongi-works.com</a></div>
 </footer>
-
+<script>
+(function(){
+  var els=document.querySelectorAll('.rv,.enso');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.2});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
 </body>
 </html>
