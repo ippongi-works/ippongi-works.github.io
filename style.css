@@ -89,7 +89,7 @@ h3{font-weight:600;color:var(--navy)}
 .goods dt{color:var(--navy)}
 .goods .go{grid-column:2;justify-self:start}
 .origin{display:grid;grid-template-columns:auto minmax(0,34em);justify-content:space-between;align-items:end;gap:48px;padding:24px var(--side) 120px}
-.origin h1{writing-mode:vertical-rl;font-size:clamp(110px,min(17vw,25vh),240px);line-height:1;letter-spacing:.04em}
+.origin h1,.origin .mark{writing-mode:vertical-rl;font-size:clamp(110px,min(17vw,25vh),240px);line-height:1;letter-spacing:.04em}
 .origin p{margin-top:22px}
 .write{padding:clamp(40px,7vw,96px) var(--side) 140px}
 .write p{margin-top:26px;max-width:40em}
@@ -120,7 +120,7 @@ h3{font-weight:600;color:var(--navy)}
 
 /* トップ */
 .top{display:grid;grid-template-columns:minmax(0,36em) auto;justify-content:space-between;align-items:end;gap:48px;padding:16px var(--side) 96px}
-.top h1{grid-column:2;grid-row:1;writing-mode:vertical-rl;font-size:clamp(64px,min(9vw,11.2vh),124px);line-height:1;letter-spacing:.02em;white-space:nowrap}
+.top h1,.top .mark{grid-column:2;grid-row:1;writing-mode:vertical-rl;font-size:clamp(64px,min(9vw,11.2vh),124px);line-height:1;letter-spacing:.02em;white-space:nowrap}
 .top .lead{font-size:clamp(25px,2.9vw,40px);line-height:1.5;font-weight:600;color:var(--navy);word-break:auto-phrase;text-wrap:balance}
 .top p+p{margin-top:22px}
 .yoin{background:var(--cream);display:grid;grid-template-columns:auto minmax(0,31em);justify-content:space-between;align-items:center;gap:clamp(40px,8vw,130px);padding:96px var(--side)}
@@ -132,10 +132,23 @@ h3{font-weight:600;color:var(--navy)}
 }
 @media (max-width:600px){
   .top{grid-template-columns:1fr;gap:36px}
-  .top h1{grid-column:1;grid-row:auto;justify-self:end;font-size:clamp(50px,8.6svh,68px)}
+  .top h1,.top .mark{grid-column:1;grid-row:auto;justify-self:end;font-size:clamp(50px,8.6svh,68px)}
   .yoin{grid-template-columns:1fr;gap:36px}
 }
 .desks{display:grid;grid-template-columns:1fr 1fr;gap:56px clamp(32px,6vw,96px);margin-top:64px}
 .desks p{margin-top:12px}
 .desks .mail{margin:22px 0 6px;font-size:clamp(20px,2.3vw,32px)}
 @media (max-width:900px){.desks{grid-template-columns:1fr;margin-top:44px}}
+
+/* 英語のページ */
+[lang=ja]{font-family:var(--mincho)}
+.mark{color:var(--navy);font-weight:600}
+.top .mark,.origin .mark{margin-top:0;max-width:none}
+html[lang=en] body{font-family:var(--latin);font-weight:400;line-height:1.7}
+html[lang=en] :is(h1,h2,h3,.brand){font-weight:400;letter-spacing:0;line-height:1.2}
+html[lang=en] .top h1{grid-column:auto;grid-row:auto;writing-mode:horizontal-tb;justify-self:auto;white-space:normal;font-size:clamp(38px,5.2vw,72px);line-height:1.1}
+html[lang=en] .top h1+p{margin-top:28px}
+html[lang=en] .origin h1{writing-mode:horizontal-tb;font-size:clamp(32px,3.6vw,50px)}
+.top .from{margin-top:18px;font-size:15px;color:var(--grey)}
+html[lang=en] .flow li::before{content:counter(n)}
+@media (max-width:600px){nav{gap:16px}html[lang=en] .top{gap:28px}html[lang=en] .top .mark{font-size:44px}}
